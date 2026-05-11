@@ -2,6 +2,9 @@
 
 An interactive LeetCode problem visualizer built with Vite, React, and TypeScript. This project provides a collection of algorithm visualizations and polished UI components for exploring, testing, and stepping through solutions.
 
+<div align="center">
+  <img src="public/screenshot.png" alt="LeetCode Visualizer Showcase" width="1000" />
+</div>
 
 ## Project Architecture
 
