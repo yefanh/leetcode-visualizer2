@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Hide scrollbar visuals but keep scroll/drag behavior. */
+.no-scrollbar {
+	-ms-overflow-style: none;
+	scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+	display: none;
+}
